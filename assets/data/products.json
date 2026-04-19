@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "title": "Pepper Spray",
+    "description": "Compact pepper spray designed for quick-access personal protection.",
+    "price": 19.99,
+    "localImageKey": "pepperSpray"
+  },
+  {
+    "id": 2,
+    "title": "Personal Safety Alarm",
+    "description": "Loud pull-pin alarm that helps attract attention during emergencies.",
+    "price": 14.99,
+    "localImageKey": "soundAlarm"
+  },
+  {
+    "id": 3,
+    "title": "Tactical Flashlight",
+    "description": "High-intensity flashlight with a sturdy body for everyday carry.",
+    "price": 29.99,
+    "localImageKey": "tacticalFlashlight"
+  },
+  {
+    "id": 4,
+    "title": "Safety Smartwatch",
+    "description": "Wearable device with fast access to emergency support features.",
+    "price": 79.99,
+    "localImageKey": "smartwatch"
+  },
+  {
+    "id": 5,
+    "title": "Defense Keychain",
+    "description": "Pocket-friendly keychain tool that stays easy to carry.",
+    "price": 12.99,
+    "localImageKey": "keychain"
+  }
+]
